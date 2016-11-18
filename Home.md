@@ -1,2 +1,2 @@
 Welcome to the myrepo wiki!
-sdf
+[http://www.baidu.com](this)
