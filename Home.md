@@ -1,2 +1,3 @@
 Welcome to the myrepo wiki!
-[http://www.baidu.com](this)
+
+[this](http://www.baidu.com)
